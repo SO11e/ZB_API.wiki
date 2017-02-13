@@ -1,3 +1,3 @@
 Welcome to the ZB_API wiki!
 
-Huidige status van de website: <status>
+In deze wiki is alle technische documentatie m.b.t. de API te vinden. Deze zal bij nieuwe of aangepaste functionaliteit worden aangevuld.
